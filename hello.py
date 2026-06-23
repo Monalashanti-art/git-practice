@@ -1,1 +1,1 @@
-pirnt("Hello Mona, this is my first Git project")
+print("Hello Mona, this is my first Git project")
